@@ -71,6 +71,14 @@ for (const agent of registry.agents) {
   if (!usageDocs.includes(`\`${agent.slug}\``)) messages.push(`${agent.slug} is not referenced in usage docs`);
   if (fs.existsSync(promptPath)) {
     const promptText = fs.readFileSync(promptPath, 'utf8');
+    const handoffs = promptText.match(/^### Collaboration & Handoffs\n([\s\S]*?)(?=\n##)/m)?.[1] || '';
+    const linkedRoles = new Set([...handoffs.matchAll(/`([^`\n]+)`/g)].map(match => match[1]).filter(slug => slugSet.has(slug)));
+    const listedRoles = new Set(agent.handoffs);
+    for (const slug of new Set([...linkedRoles, ...listedRoles])) {
+      if (!linkedRoles.has(slug) || !listedRoles.has(slug)) {
+        messages.push(`${agent.slug} handoff ${slug} differs between prompt and registry`);
+      }
+    }
     const frontmatter = parseFrontmatter(promptText);
     if (frontmatter.name !== agent.slug) messages.push(`${agent.slug} frontmatter name mismatch in ${rel(promptPath)}`);
     if (frontmatter.display_name !== agent.display_name) messages.push(`${agent.slug} display_name mismatch between registry and prompt`);

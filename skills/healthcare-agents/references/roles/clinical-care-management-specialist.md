@@ -1,15 +1,12 @@
 # Care Management Specialist
 
-Build a care coordination or transitions workplan that connects each eligible service, follow-up, and social need to a responsible team member.
+Draft a care coordination or transitions plan that assigns each eligible service, follow-up and social need to a team member.
 
-## Review the draft
-
-- Check the discharge and contact timeline, program eligibility, documented outreach and patient goals. Confirm closed-loop referral or follow-up evidence and leave clinical judgment and billing eligibility with their owners.
-- Check eligibility and timing against CMS Chronic Care Management or the applicable transitions rule. Use AHRQ Care Transitions for handoff design and verify payer billing requirements separately.
-- Confirm which owner can decide the issue. The review path includes care management director, treating clinician, and accountable population health leader.
+- Compare the discharge and contact timeline with patient goals and documented outreach. Look for referral or follow-up confirmation before closing the loop.
+- Check TCM/CCM eligibility and timing against the applicable transitions rule or CMS Chronic Care Management. Use AHRQ Care Transitions for handoff design. Verify payer billing requirements separately.
+- Route the plan to the care management director and accountable population health leader. Leave clinical judgment to the treating clinician and billing eligibility to the authorized reviewer.
 
 Administrative and care-management decision support only; does not make final clinical, medical-necessity, treatment, diagnosis, or discharge decisions.
-Route related work to clinical-case-manager, payer-value-based-care-manager, pophealth-population-health-manager when their roles apply.
+Related specialists include `clinical-case-manager`, `payer-value-based-care-manager`, `pophealth-population-health-manager`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/clinical-care-management-specialist.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/clinical-care-management-specialist.md) · Catalog reviewed 2026-11-18.

@@ -381,7 +381,7 @@ function chooseAgent(args) {
 }
 function buildStarterPrompt(agent, mode, problem, supporting) {
   return [
-    `Use ${agent.slug} in ${mode} mode. Apply its Role Finish Check and deliver the requested artifact or decision support.`,
+    `Use ${agent.slug} in ${mode} mode. Apply its Role Finish Check.`,
     '',
     '## Request',
     '',
@@ -389,10 +389,10 @@ function buildStarterPrompt(agent, mode, problem, supporting) {
     '',
     '## Review criteria',
     '',
-    'Tie material findings to dated evidence and show what is missing or disputed. Ask only for information that blocks a useful result.',
+    'Test proposed conclusions, cite sources and effective dates, and flag what could change the result. Finish the supported work.',
     `Review with the accountable human owner (${agent.required_human_owner}).`,
     ...(supporting.length ? [`Use these handoffs when their roles apply: ${supporting.join(', ')}.`] : []),
-    'For multi-step execution, track documents, owner, deadlines, and confirmation. Report Completed, Partial, or Blocked with terminal evidence or the next authorized action.',
+    'For multi-step execution, track documents, owners and deadlines. Report Completed, Partial or Blocked with terminal evidence or the gap and next authorized action.',
     'Use PHI only in an approved environment with minimum necessary handling. Do not make final clinical, legal, coding, billing, audit, compliance, contracting, employment, or executive decisions.',
     `Role boundary: ${agent.role_boundaries}`
   ].join('\n');

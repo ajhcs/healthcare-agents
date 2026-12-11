@@ -1,6 +1,6 @@
 # Codex
 
-For **2.0.0-beta.3**, start with [version and profile selection](../../INSTALL.md#choose-a-version-and-profile). The [package-owned local profile](admin-v2-stdio-bridge.md) documents the exact tested POSIX host, preparation, activation and removal. Follow its dependency preflight; host/client versions outside that record need separate acceptance.
+For **2.0.0-beta.4**, start with [version and profile selection](../../INSTALL.md#choose-a-version-and-profile). The [package-owned local profile](admin-v2-stdio-bridge.md) documents the exact tested POSIX host, preparation, activation and removal. Follow its dependency preflight; host/client versions outside that record need separate acceptance.
 
 The beta `healthcare-agents` router matches the request against a compact workflow index and opens each selected workflow’s detail file. For each deliverable without a matching workflow, it opens the selected specialist’s compact brief. Full specialist prompts supply detailed methods and templates when needed. Free-text CLI calls offer discovery candidates. Use `--selection` with a rationale for host-inferred IDs, preserving the order of all requested workups. Use `--workflow` or `--agent` when the user explicitly selected the ID. [Routing authority](../admin-v2/routing-authority.md)
 

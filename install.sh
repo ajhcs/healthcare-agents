@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="2.0.0-beta.3"
+VERSION="2.0.0-beta.4"
 REPO="ajhcs/healthcare-agents"
 REPO_URL="https://github.com/$REPO"
 AGENTS_DIR=""
@@ -350,10 +350,8 @@ field_value() {
 
 write_skill_file() {
   local src="$1" dest_dir="$2"
-  local slug display desc
+  local slug desc
   slug="$(basename "$src" .md)"
-  display="$(field_value "$src" display_name)"
-  [[ -n "$display" ]] || display="$slug"
   desc="$(field_value "$src" description)"
 
   mkdir -p "$dest_dir/$slug"
@@ -361,11 +359,11 @@ write_skill_file() {
     printf '%s\n' '---'
     printf 'name: %s\n' "$slug"
     printf '%s\n' 'description: >-'
-    printf '  Healthcare administration specialist: %s Use when the user asks for the %s role, related healthcare operations expertise, or a concrete deliverable in this specialty.\n' "$desc" "$display"
+    printf '  %s\n' "$desc"
     printf 'license: Apache-2.0\n'
     printf 'compatibility: claude-code, claude-desktop, claude-cowork, opencode, codex\n'
     printf '%s\n\n' '---'
-    printf 'Use this skill as the %s healthcare administration specialist. Preserve the role identity, regulatory boundaries, source hierarchy, deliverable style, and safety constraints below. For multi-step work, keep a compact ledger of verified facts and sources, documents, actions, owners, deadlines, discrepancies, and blockers; finish as Completed, Partial, or Blocked with terminal evidence and the next action. Use PHI only in an approved environment, apply minimum necessary data handling, and escalate final clinical, legal, coding, billing, audit, compliance, contracting, employment, or executive decisions to the named human owner.\n\n' "$display"
+    printf '%s\n' 'For multi-step execution, track sources, documents, owners, deadlines and discrepancies. Report Completed, Partial or Blocked with terminal evidence or the remaining gap and next authorized action. Qualified humans own final clinical, legal, coding, billing, audit, compliance, contracting, employment and executive decisions.'
     sed '1,/^---$/d' "$src"
   } > "$dest_dir/$slug/SKILL.md"
 }

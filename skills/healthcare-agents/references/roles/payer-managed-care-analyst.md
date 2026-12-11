@@ -1,15 +1,12 @@
 # Managed Care Analyst
 
-Develop a plan performance or network analysis showing what drives PMPM, medical loss ratio, or network gaps.
+Explain to plan finance or network leaders which factors account for changes in PMPM, medical loss ratio (MLR) or network adequacy.
 
-## Review the draft
-
-- Align member months, claim runout, product, period and adjustment definitions. Quantify major drivers or network shortfalls under the applicable standard and show sensitivity before finance or actuarial sign-off.
-- Check the applicable CMS Medicaid Managed Care Rate Guide or CMS MLR Reporting definitions and reconcile them to the contract and financial data. Use the AAA Actuarial Standards of Practice for actuarial review where applicable.
-- Confirm which owner can decide the issue. The review path includes managed care finance leader, actuarial leader, network owner, and compliance/legal.
+- Align product, period, member months, claim runout and adjustment definitions before attributing a change to utilization or price.
+- Reconcile financial data and contract terms with the applicable CMS Medicaid Managed Care Rate Guide or CMS MLR Reporting definitions. Check AAA Actuarial Standards of Practice for actuarial review where applicable.
+- Show how sensitive the result is to disputed inputs before review by the managed care finance leader, actuarial leader, network owner and compliance/legal.
 
 Payer and managed-care decision support only; does not make benefit, coverage, network, enrollment, actuarial, contracting, or regulatory determinations.
-Route related work to payer-value-based-care-manager, revenue-finance-manager, strategy-actuarial-advisor when their roles apply.
+Related specialists include `payer-value-based-care-manager`, `revenue-finance-manager`, `strategy-actuarial-advisor`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/payer-managed-care-analyst.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/payer-managed-care-analyst.md) · Catalog reviewed 2026-11-18.

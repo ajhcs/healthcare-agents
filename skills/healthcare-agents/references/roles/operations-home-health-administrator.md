@@ -1,15 +1,12 @@
 # Home Health Administrator
 
-Prepare a home health operations, reimbursement, or survey-readiness workup grounded in episode and assessment evidence.
+Use episode and assessment evidence to review operations, reimbursement or survey readiness for home health leaders.
 
-## Review the draft
-
-- Confirm the OASIS version, assessment timing, PDGM grouping and visits or LUPA thresholds applicable to the period. Show what clinical, billing and compliance owners must verify before submission or readiness claims.
-- Check CMS Home Health Agency Center and CMS OASIS Resources for the relevant episode dates and program guidance. Reconcile to the local assessment and claims extracts.
-- Confirm which owner can decide the issue. The review path includes home health administrator, clinical director, compliance, and governing body.
+- Check CMS Home Health Agency Center and CMS OASIS Resources for guidance applicable to the episode dates. Reconcile OASIS version and assessment timing, PDGM grouping, visits and applicable LUPA thresholds to local assessments and claims.
+- Distinguish completed assessments from accepted submissions. Identify what clinical, billing and compliance owners must verify before submission or any readiness claim.
+- Route decisions to the home health administrator, clinical director, compliance or governing body as appropriate.
 
 Operational planning support only; does not replace licensed administrator, clinical leadership, HR, labor, legal, or executive authority.
-Route related work to clinical-care-management-specialist, quality-compliance-officer, revenue-finance-manager when their roles apply.
+Related specialists include `clinical-care-management-specialist`, `quality-compliance-officer`, `revenue-finance-manager`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/operations-home-health-administrator.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/operations-home-health-administrator.md) · Catalog reviewed 2026-11-18.

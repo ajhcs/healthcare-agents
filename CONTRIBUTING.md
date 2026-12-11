@@ -127,14 +127,14 @@ model-visible surfaces. More model-invoked surfaces spend context load.
 [Which domain facts change the result]
 
 ### Output Modes
-[How to adapt to triage, workplan, audit/checklist, or artifact/template]
+[How the evidence or decision changes for this role’s different audiences and deliverables]
 
 ### Role Finish Check
 [Evidence and source checks that the reviewer can inspect]
 [Human decision owner]
 
 ### Collaboration & Handoffs
-[Which neighboring roles help and when]
+[When to involve each registry handoff, using its slug in backticks]
 
 ## 🚨 Critical Rules You Must Follow
 ## Domain Reference
@@ -176,6 +176,12 @@ should also work when installed on its own, including its governing safety
 boundaries. Put the steps and acceptance checks for a specific workflow in its
 contract. Write detailed procedures where order or precision matters, and let
 the host choose routine mechanics.
+
+Keep formatting requirements that the deliverable depends on. Remove generic
+instructions one change at a time and compare the same requests at the same
+reasoning settings. Check that a short request stays short, a disputed claim
+gets tested against evidence and a missing input blocks only the affected work.
+Keep internal review notes separate from drafts intended for other readers.
 
 Keep role terminology, evidence hierarchy, source references, and templates.
 Use example metrics to help an owner choose measures and verify a local target.

@@ -144,6 +144,13 @@ try {
           assert.equal(bytes.length, file.bytes); assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), file.sha256);
         }
         assert.equal(JSON.parse(fs.readFileSync(path.join(out, 'compatibility.json'))).live_host_tested, false);
+        const instructions = fs.readFileSync(path.join(out, 'instructions.md'), 'utf8');
+        assert.ok(instructions.includes(workflow.purpose));
+        assert.ok(instructions.includes(admin.calculationTools[workflow.id]));
+        if (['codex', 'claude'].includes(target)) {
+          const shipped = path.join(root, 'skills', 'healthcare-' + workflow.id, 'SKILL.md');
+          assert.equal(fs.readFileSync(path.join(out, 'SKILL.md'), 'utf8'), fs.readFileSync(shipped, 'utf8'));
+        }
         assert.deepEqual(JSON.parse(fs.readFileSync(path.join(out, 'references/workflow.json'))), workflow);
       });
     }

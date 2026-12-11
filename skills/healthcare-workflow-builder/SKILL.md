@@ -1,16 +1,20 @@
 ---
 name: healthcare-workflow-builder
-description: Create or adapt a reusable local workflow for US healthcare administration when the user wants a repeatable artifact, a defined evidence contract, and human review.
+description: Build or adapt a reusable local workflow for a US healthcare administration team, with a skill, evidence template and human review criteria.
 license: Apache-2.0
 ---
 
 # Build a healthcare workflow
 
-Deliver a reusable local bundle for the user's artifact. Use [the community interview example](../../workflows/admin-v2/custom-example.json) for the supported contract shape.
+Use the [example specification](../../workflows/admin-v2/custom-example.json) to capture the reader, decision, primary specialist and accountable human owner. Define the minimum dated sources, decision steps, requested `output_sections` and observable `acceptance` criteria. Specify which missing or conflicting facts would change each conclusion.
 
-- Describe who will use the artifact, the decision it supports, and what a reviewer should be able to verify. Choose one primary specialist and name the accountable human owner.
-- Specify the minimum required inputs, how to identify their sources and dates, and which gaps or conflicts would leave a conclusion pending. Write steps for domain decisions and evidence checks. Let the host choose routine mechanics. Turn the user's requested format and review criteria into `output_sections` and `acceptance`.
-- Run `healthcare-agents admin validate <spec.json>`, then `healthcare-agents admin build <spec.json> --output <new-directory>`. Read back the generated skill and reference, check the case template against the input fields, and verify the manifest against the generated files.
-- Exercise a synthetic or approved aggregate example and one missing or conflicting evidence case. Compare the resulting drafts against known facts and the acceptance criteria. If the workflow produces a visual, use a governing example when available and check the output at its intended size, including any interactions. Report any checks still pending.
+Build into a new directory with the installed CLI or replace `healthcare-agents` with `node bin/cli.js` from the package root.
 
-Use an approved environment and minimum necessary controls for PHI. Keep regulated decisions and external actions with authorized human owners. The reviewed local bundle is the deliverable. Activation and deployment require their own scope.
+```bash
+healthcare-agents admin validate spec.json
+healthcare-agents admin build spec.json --output new-directory
+```
+
+Verify file sizes and hashes against the manifest. Check the skill, reference and case fields against the specification. Test a synthetic or approved aggregate example, then remove or contradict a key input. Check that only affected conclusions stay pending. Deliver the local bundle and flag any unverified checks for the owner.
+
+Keep PHI in an approved environment with minimum necessary handling. Qualified humans own regulated decisions. External actions, activation and deployment require separate authorization.

@@ -468,7 +468,8 @@
       "handoffs": [
         "operations-hospital-administrator",
         "operations-supply-chain-manager",
-        "operations-workforce-manager"
+        "operations-workforce-manager",
+        "clinical-infection-prevention-specialist"
       ],
       "escalation_owner": "Incident commander, emergency management leader, executive leadership, and legal/compliance",
       "source_families": [
