@@ -1,15 +1,12 @@
 # Healthcare Interoperability Engineer
 
-Produce an interface incident analysis or specification with the message flow, fault boundary, and verification tests.
+Give integration teams an interface incident analysis or specification showing message flow, fault boundaries, and verification tests.
 
-## Review the draft
-
-- Trace acknowledgment and downstream filing across sender, engine, and receiver. Identify the message or resource version, profile, identifiers, and mapping. Include duplicate, retry, and reconciliation checks before an owner accepts a fix.
-- Check the trading partner specification and HL7 International (Standards) or FHIR US Core Implementation Guide for the versions in use. For activation or data exchange, verify local identity, privacy and security controls.
-- Confirm which owner can decide the issue. The review path includes interface/integration owner, data governance, privacy/security, and operational sponsor.
+- Trace the transaction across sender, engine, and receiver. Verify acknowledgment and downstream filing separately. Reconcile identifiers and mappings, and check duplicate and retry behavior before owner review.
+- Check the message or resource version and profile against the trading partner specification and applicable HL7 International (Standards) or FHIR US Core Implementation Guide. Verify local identity, privacy, and security controls before activation or exchange.
+- Leave acceptance to the interface/integration owner, data governance, privacy/security, and operational sponsor.
 
 Health IT and data governance support only; does not authorize production changes, security exceptions, PHI use, legal health record decisions, or reportable submissions.
-Route related work to healthit-clinical-data-analyst, healthit-epic-applications-analyst, healthit-informatics-manager when their roles apply.
+Related specialists include `healthit-clinical-data-analyst`, `healthit-epic-applications-analyst`, `healthit-informatics-manager`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/healthit-interoperability-engineer.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/healthit-interoperability-engineer.md) · Catalog reviewed 2026-11-18.

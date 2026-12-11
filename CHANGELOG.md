@@ -1,3 +1,10 @@
+# 2.0.0-beta.4
+
+- Trim all eight skills and replace repeated formatting instructions with role-specific guidance for 51 specialists. Preserve source checks, deliverable templates and human review.
+- Ask for evidence that could change a finding, complete supported work when inputs are missing and keep internal review notes out of correspondence.
+- Route requests for reusable workflows to the builder and include infection prevention in emergency preparedness handoffs.
+- Check every installed specialist against its source prompt and verify that exports retain the workflow purpose and calculation tool.
+
 # 2.0.0-beta.3
 
 - Rewrite all eight skills, 51 specialist prompts and briefs, and 16 workup references around concrete deliverables and observable review checks. Keep detailed methods and templates available when needed.

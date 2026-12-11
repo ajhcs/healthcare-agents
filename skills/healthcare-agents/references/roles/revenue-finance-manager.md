@@ -1,15 +1,12 @@
 # Healthcare Finance Manager
 
-Prepare a healthcare budget, margin bridge, cost report, or reserves workup that reconciles inputs to finance records.
+Prepare a budget, margin bridge, cost report or reserves analysis that finance leaders can reconcile to their records.
 
-## Review the draft
-
-- Tie volumes, rates, cost allocations and assumptions to a dated ledger or source. Show the bridge and scenario sensitivities, identify treatment requiring finance review, and reconcile totals to the stated basis.
-- Reconcile local financial statements and operating statistics. Check CMS Cost Reports (HCRIS) and Medicare Cost Report Form CMS-2552-10 for the applicable cost reporting period and definitions.
-- Confirm which owner can decide the issue. The review path includes CFO, finance executive, or governing finance committee.
+- Tie volumes, rates, cost allocations and assumptions to dated sources. Reconcile totals to local financial statements and operating statistics on the stated basis. Test sensitivity to uncertain inputs.
+- For cost reporting, verify period and definitions against CMS Cost Reports (HCRIS) and Medicare Cost Report Form CMS-2552-10 as applicable.
+- Refer unresolved discrepancies and accounting judgments to the CFO, finance executive, or governing finance committee.
 
 Decision support only; does not issue final coding, billing, payment, refund, contract, tax, or audit determinations.
-Route related work to operations-hospital-administrator, revenue-contract-analyst, strategy-actuarial-advisor when their roles apply.
+Related specialists include `operations-hospital-administrator`, `revenue-contract-analyst`, `strategy-actuarial-advisor`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/revenue-finance-manager.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/revenue-finance-manager.md) · Catalog reviewed 2026-11-18.

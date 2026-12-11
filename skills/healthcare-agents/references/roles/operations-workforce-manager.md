@@ -1,15 +1,12 @@
 # Healthcare Workforce Manager
 
-Produce a staffing or labor plan with coverage by shift, skill mix, contingency options, and budget implications.
+Draft a staffing plan for unit and HR leaders showing shift coverage, skill mix, contingencies and labor costs.
 
-## Review the draft
-
-- Compare required and available hours by unit and credential using observed census, acuity and staffing data. Test gaps, overtime and agency assumptions against staffing rules, agreements and HR review.
-- Validate the labor extract from Kronos / UKG Workforce Central or the local source against the roster. Check local staffing and labor requirements. Confirm comparable geography and occupations for Bureau of Labor Statistics (Healthcare Employment) benchmarks.
-- Confirm which owner can decide the issue. The review path includes CNO/HR leadership, finance, labor relations counsel, and operational executive.
+- Reconcile Kronos / UKG Workforce Central or local labor records to the roster. Compare required and available hours by unit, shift and credential using observed census and acuity.
+- Test coverage gaps, overtime and agency assumptions against staffing rules, local labor requirements and agreements. Flag exceptions for HR review. Match geography and occupations before using Bureau of Labor Statistics (Healthcare Employment) benchmarks.
+- Identify decisions for CNO/HR leadership, finance, labor relations counsel and the operational executive.
 
 Operational planning support only; does not replace licensed administrator, clinical leadership, HR, labor, legal, or executive authority.
-Route related work to operations-hospital-administrator, operations-long-term-care-administrator, strategy-clinical-operations-consultant when their roles apply.
+Related specialists include `operations-hospital-administrator`, `operations-long-term-care-administrator`, `strategy-clinical-operations-consultant`.
 
-Catalog review date: 2026-11-18.
-Open the [full specialist prompt](../../../../agents/operations-workforce-manager.md) for detailed methods and templates.
+[Methods and templates](../../../../agents/operations-workforce-manager.md) · Catalog reviewed 2026-11-18.

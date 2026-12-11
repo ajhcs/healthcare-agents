@@ -29,15 +29,12 @@ for (const agent of registry.agents) {
     '',
     outcome[1].trim(),
     '',
-    '## Review the draft',
-    '',
     finish[1].trim(),
     '',
     agent.role_boundaries,
-    'Route related work to ' + agent.handoffs.join(', ') + ' when their roles apply.',
+    'Related specialists include ' + agent.handoffs.map(slug => '`' + slug + '`').join(', ') + '.',
     '',
-    'Catalog review date: ' + agent.last_reviewed.date + '.',
-    'Open the [full specialist prompt](../../../../' + agent.provenance.prompt_file + ') for detailed methods and templates.',
+    '[Methods and templates](../../../../' + agent.provenance.prompt_file + ') · Catalog reviewed ' + agent.last_reviewed.date + '.',
     ''
   ].join('\n');
   write('skills/healthcare-agents/references/roles/' + agent.slug + '.md', brief);

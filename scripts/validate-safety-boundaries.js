@@ -57,15 +57,22 @@ if (!hasAll(cliPrompt, ['approved environment', 'minimum necessary', 'Do not mak
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'healthcare-agents-safety-'));
 try {
-  runRequired('bash', ['install.sh', 'quality-compliance-officer', '--agent-skills'], { env: { HOME: path.join(tmp, 'home'), NO_COLOR: '1' } });
-  const skill = fs.readFileSync(path.join(tmp, 'home', '.agents', 'skills', 'quality-compliance-officer', 'SKILL.md'), 'utf8');
-  if (!skill.startsWith('---\nname: quality-compliance-officer')) messages.push('generated SKILL.md is missing frontmatter');
-  if (!hasAll(skill, ['approved environment', 'minimum necessary', 'Critical Rules You Must Follow', 'Collaboration & Handoffs'])) {
-    messages.push('generated SKILL.md does not preserve safety language and original prompt body');
+  const home = path.join(tmp, 'home');
+  runRequired('bash', ['install.sh', '--agent-skills'], { env: { HOME: home, NO_COLOR: '1' } });
+  for (const agent of registry.agents) {
+    const skill = fs.readFileSync(path.join(home, '.agents', 'skills', agent.slug, 'SKILL.md'), 'utf8');
+    const prompt = fs.readFileSync(path.join(ROOT, agent.provenance.prompt_file), 'utf8');
+    const body = prompt.replace(/^---\n[\s\S]*?\n---\n/, '');
+    if (!skill.startsWith(`---\nname: ${agent.slug}\n`) || !skill.split('\n---\n')[0].includes(agent.description)) {
+      messages.push(`${agent.slug} skill lost its routing metadata`);
+    }
+    if (!skill.endsWith(body) || !hasAll(skill, ['approved environment', 'minimum necessary', 'Critical Rules You Must Follow', 'Collaboration & Handoffs'])) {
+      messages.push(`${agent.slug} skill does not preserve safety language and original prompt body`);
+    }
   }
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 
 fail(messages);
-console.log(`safety boundaries ok: ${registry.agents.length} registry entries, ${agentFiles().length} prompts, CLI prompt, generated skill`);
+console.log(`safety boundaries ok: ${registry.agents.length} registry entries and generated skills, ${agentFiles().length} prompts, CLI prompt`);
