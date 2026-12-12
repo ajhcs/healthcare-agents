@@ -1,9 +1,9 @@
 # Healthcare Agents
 
-Use Node 18.14.1 or later and the committed npm lockfile. Read the relevant contract in `README.md`, `INSTALL.md`, and `CONTRIBUTING.md`. The Codex router is `skills/healthcare-agents/SKILL.md`. Regenerate router indexes after routing data changes and regenerate the beta role briefs and workflow skills after their source prompts or contracts change.
+Use Node 18.14.1+ and the npm lockfile. See `README.md`, `INSTALL.md` and `CONTRIBUTING.md`. Keep `skills/healthcare-agents/SKILL.md` and router indexes aligned with routing data. Refresh beta briefs and workflow skills after prompt or contract changes.
 
-Run the affected checks from `package.json`. `npm test` runs the local release suite. It includes package and installer checks. Report model evaluation, domain review, and release evidence independently.
+Keep specialist terminology, checks, source hierarchy and templates. For [evaluations](.claude/commands/eval.md), edit only the requested slug's prompt. Leave the rubric and baselines unchanged, append scores to `eval/results.tsv` and use `eval/run-logs/` for disposable output.
 
-Keep specialist terminology and preserve the domain checks, source hierarchy, and deliverable templates that make each role useful. For an evaluation run, use `.claude/commands/eval.md` with the requested slug. Keep `eval/rubric.md` and `eval/role-baselines/` immutable. Append scores to `eval/results.tsv` and write disposable logs under `eval/run-logs/`. Only edit the requested source prompt during a role evaluation.
+Test affected packages. `npm test` covers release packaging and installation. Separate model evaluation, domain review and release evidence.
 
-Use a feature branch and the PR workflow for changes going to GitHub. After merge, fetch and align local `main` to `origin/main`. Use `bd` for tracker updates, with `bd-agent-sync pull` before changes and `bd-agent-sync push` afterward. Use `bd import` and `bd export` for the Beads JSONL bridge.
+For authorized GitHub work use a feature branch and PR, then align local `main` with `origin/main` after merge. For scoped tracker work use `bd`, `bd-agent-sync pull` before writes and `bd-agent-sync push` afterward. Use `bd import` and `bd export` for JSONL.
